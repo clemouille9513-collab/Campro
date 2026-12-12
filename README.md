@@ -3,12 +3,12 @@
 Appli caméra pour Pixel 8 Pro : rendu photo détaillé et coloré, horizon lock photo et vidéo.
 
 ## Obtenir l'APK
-1. Crée un dépôt GitHub (privé ou public) et envoie-y tout ce dossier.
-2. Onglet **Actions** > **Build APK** > attends la fin (environ 5 min).
-3. Télécharge l'artefact **PixelPro-Camera-APK**, décompresse, installe `app-debug.apk`
-   (autorise l'installation depuis des sources inconnues).
+Chaque push sur `main` lance automatiquement le workflow **Build APK**. Il est aussi
+possible de le lancer manuellement depuis l'onglet **Actions**. Une fois terminé,
+télécharge l'artefact **PixelPro-Camera-APK** et installe `app-debug.apk`
+(autorise l'installation depuis des sources inconnues).
 
-Ou, sur un PC avec Android Studio : ouvre le dossier, puis Build > Build APK(s).
+Avec Android Studio, ouvre le dossier du projet puis utilise **Build > Build APK(s)**.
 
 ## Fonctions
 - Photo : JPEG qualité 100, ISP en mode haute qualité (netteté, bruit, tonemap, aberrations).
